@@ -1,0 +1,9 @@
+<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <svg fill="none" viewBox="0 0 7 5" id="icon-arrow-down" xmlns="http://www.w3.org/2000/svg">
+      <path d="M6.333 0h-6a.334.334 0 0 0-.266.533l3 4a.333.333 0 0 0 .533 0l3-4A.333.333 0 0 0 6.333 0Z"
+         fill="currentColor" />
+   </svg>
+   <svg fill="none" viewBox="0 0 32 32" id="icon-plus" xmlns="http://www.w3.org/2000/svg">
+      <path d="M14.667 14.667v-8h2.666v8h8v2.667h-8v8h-2.666v-8h-8v-2.667h8Z" fill="currentColor" />
+   </svg>
+</svg>
